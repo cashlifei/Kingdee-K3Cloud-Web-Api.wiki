@@ -8,12 +8,12 @@ K/3Cloud BOS提供了.net版本的webapi client sdk，方便二次开发集成�
  *
  * @author Carl Li <cashlifei@hotmail.com>
 
- */
-import java.util.List;
-import com.lifei.k3cloudwebapi.ApiClient;
-import com.lifei.k3cloudwebapi.K3CloudApiClient;
+ */<br/>
+import java.util.List;<br/>
+import com.lifei.k3cloudwebapi.ApiClient;<br/>
+import com.lifei.k3cloudwebapi.K3CloudApiClient;<br/>
 
-public class DemoTest {
+public class DemoTest {<br/>
 
     static String K3CloudURL = "<a href=\"http://localhost:1600/\">http://localhost:1600/</a>";
     static String dbId = "5805e44292bf19";
